@@ -574,9 +574,9 @@ spring.jpa.show-sql=true
 
 ## 👨‍💻 Developer
 
-**Your Name**  
-Email: your.email@example.com  
-GitHub: https://github.com/yourusername
+**Aryan Verma**  
+Email: int.aryanverma@gmail.com  
+GitHub: https://github.com/aryan-oo9
 
 ---
 
