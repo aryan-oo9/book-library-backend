@@ -3,7 +3,6 @@
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.2-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue.svg)](https://www.postgresql.org/)
-[![License](https://img.shields.io/badge/License-Educational-yellow.svg)]()
 
 A secure RESTful API for managing personal book collections with JWT-based authentication.
 
@@ -577,12 +576,6 @@ spring.jpa.show-sql=true
 **Aryan Verma**  
 Email: int.aryanverma@gmail.com  
 GitHub: https://github.com/aryan-oo9
-
----
-
-## 📄 License
-
-This project is created for internship assessment purposes.
 
 ---
 
